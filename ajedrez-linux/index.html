@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avalos Chess — Juego de ajedrez para Linux con Stockfish y motores UCI + Versión Web</title>
+  <meta name="description" content="Descargá Avalos Chess, un juego de ajedrez nativo para Linux (.AppImage) y web gratis con Stockfish, Obsidian, PlentyChess, Reckless, análisis multi-motor UCI y base de partidas SQLite." />
+  <meta name="keywords" content="juego de ajedrez para linux, ajedrez linux stockfish, avalos chess, linux chess app uci, ajedrez offline linux appimage, analizar partidas ajedrez linux" />
+  <meta name="author" content="Dr. Lucas Serafín Ávalos" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://avaloslucas.github.io/ajedrez-linux/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Avalos Chess — Juego de ajedrez para Linux con Stockfish y motores UCI + Versión Web" />
+  <meta property="og:description" content="Descargá Avalos Chess, un juego de ajedrez nativo para Linux (.AppImage) y web gratis con Stockfish, Obsidian, PlentyChess, Reckless, análisis multi-motor UCI y base de partidas SQLite." />
+  <meta property="og:url" content="https://avaloslucas.github.io/ajedrez-linux/" />
+  <meta property="og:image" content="https://avaloslucas.github.io/assets/cards/avalos-chess.svg" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Avalos Chess — Juego de ajedrez para Linux con Stockfish y motores UCI + Versión Web" />
+  <meta name="twitter:description" content="Descargá Avalos Chess, un juego de ajedrez nativo para Linux (.AppImage) y web gratis con Stockfish, Obsidian, PlentyChess, Reckless, análisis multi-motor UCI y base de partidas SQLite." />
+  <meta name="twitter:image" content="https://avaloslucas.github.io/assets/cards/avalos-chess.svg" />
+
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Avalos Chess",
+  "softwareVersion": "2.7.0",
+  "operatingSystem": "Linux x86_64 (AppImage) & Web",
+  "applicationCategory": "GameApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Lucas Serafín Ávalos",
+    "url": "https://avaloslucas.github.io/"
+  },
+  "url": "https://avaloslucas.github.io/ajedrez-linux/",
+  "downloadUrl": "https://github.com/avaloslucas/avalos-chess/releases/latest",
+  "description": "Descargá Avalos Chess, un juego de ajedrez nativo para Linux (.AppImage) y web gratis con Stockfish, Obsidian, PlentyChess, Reckless, análisis multi-motor UCI y base de partidas SQLite.",
+  "inLanguage": [
+    "es",
+    "en"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Avalos Chess funciona sin conexión a internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Tanto el .AppImage para Linux como la versión web descargable (HTML único) funcionan 100 % offline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué motores de ajedrez soporta en Linux?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Soporta cualquier motor compatible con el protocolo UCI, incluyendo Stockfish, Obsidian, PlentyChess y Reckless."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo jugar sin instalar nada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, podés abrir la versión web directamente en avaloslucas.github.io/avalos-chess/."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="https://avaloslucas.github.io/">Dr. Lucas Serafín Ávalos</a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="https://avaloslucas.github.io/traductor-pdf-a-html/">Traductor PDF a HTML</a>
+        <a href="https://avaloslucas.github.io/gnusync/">GNUSync</a>
+        <a href="https://avaloslucas.github.io/ajedrez-linux/">Ajedrez Linux</a>
+        <a href="https://avaloslucas.github.io/appimage-setup/">appimage-setup</a>
+        <a href="https://avaloslucas.github.io/popupclip/">PopupClip</a>
+        <a href="https://avaloslucas.github.io/atlas-arritmias/">Atlas ECG</a>
+        <a href="https://avaloslucas.github.io/medkcal/">MedKcal</a>
+        <a href="https://github.com/avaloslucas" rel="noopener">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <div class="breadcrumb"><a href="https://avaloslucas.github.io/">← Inicio</a> / Avalos Chess</div>
+    <section class="hero">
+      <img class="banner" src="../assets/cards/avalos-chess.svg" alt="Avalos Chess" />
+      <h1>Avalos Chess — Juego de ajedrez para Linux (AppImage) y Navegador Web</h1>
+      <p class="lead">Jugá, entrená aperturas y analizá tus partidas de ajedrez en Linux con motores UCI de élite (Stockfish, Obsidian, PlentyChess y Reckless), barra de evaluación, estimación de ELO y base de datos SQLite local — o jugá al instante en tu navegador sin instalar nada.<br/><br/><em>Play and analyze chess games on Linux (native Tauri v2 AppImage) or directly in your browser with multi-engine UCI analysis (Stockfish, Obsidian, PlentyChess, Reckless) and a local SQLite game archive.</em></p>
+      <div class="badges">
+        <span class="badge">Versión 2.7.0</span>
+        <span class="badge">Linux x86_64 (AppImage) & Web</span>
+        <span class="badge">Gratis · Free</span>
+        <span class="badge">🇪🇸 ES / 🇬🇧 EN</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://avaloslucas.github.io/avalos-chess/">🌐 Probar online ahora</a>
+        <a class="btn btn-green" href="https://github.com/avaloslucas/avalos-chess/releases/latest">📦 Descargar última versión</a>
+        <a class="btn btn-ghost" href="https://github.com/avaloslucas/avalos-chess">📂 Código en GitHub (ES)</a>
+        <a class="btn btn-ghost" href="https://github.com/avaloslucas/avalos-chess/blob/main/README.en.md">🇬🇧 English Docs</a>
+      </div>
+    </section>
+
+    <section class="section-box">
+      <h2>Características principales / Key Features</h2>
+      <ul>
+        <li><strong>Análisis Multi-Motor UCI nativo:</strong> Compará líneas en vivo con Stockfish, Obsidian, PlentyChess y Reckless configurables desde engines.toml.</li>
+        <li><strong>Tablero personalizable y detector de aperturas:</strong> 6 temas visuales (incluyendo modo clásico y niños), 7 sets de piezas SVG, sonido WebAudio y reconocimiento de aperturas.</li>
+        <li><strong>Revisión de partidas y base SQLite local:</strong> Guardá todas tus partidas en tu equipo con soporte completo PGN, FEN, SAN y UCI, sin depender de cuentas online.</li>
+        <li><strong>También jugable online 100 % gratis:</strong> Si no estás en Linux, abrí la versión web autocontenida en cualquier PC, tablet o celular.</li>
+      </ul>
+    </section>
+
+    <section class="section-box">
+      <h2>Cómo instalar y ejecutar en Linux</h2>
+      <pre><code>chmod +x avalos_chess.appimage
+./avalos_chess.appimage</code></pre>
+      <p>También podés integrarlo al menú del sistema y mantenerlo actualizado automáticamente usando <a href="https://avaloslucas.github.io/appimage-setup/"><code>appimage-setup</code></a>.</p>
+    </section>
+
+    <h2>Preguntas frecuentes (FAQ)</h2>
+    <details class="faq"><summary>¿Avalos Chess funciona sin conexión a internet?</summary><p>Sí. Tanto el .AppImage para Linux como la versión web descargable (HTML único) funcionan 100 % offline.</p></details>
+    <details class="faq"><summary>¿Qué motores de ajedrez soporta en Linux?</summary><p>Soporta cualquier motor compatible con el protocolo UCI, incluyendo Stockfish, Obsidian, PlentyChess y Reckless.</p></details>
+    <details class="faq"><summary>¿Puedo jugar sin instalar nada?</summary><p>Sí, podés abrir la versión web directamente en avaloslucas.github.io/avalos-chess/.</p></details>
+
+    <footer>
+      <div>© 2026 Dr. Lucas Serafín Ávalos · Software rápido, local y sin telemetría para Linux, Medicina y Web.</div>
+      <div>
+        <a href="https://github.com/avaloslucas">GitHub</a> ·
+        <a href="https://paypal.me/lavalos84">Apoyar con PayPal</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GNUSync — Sincronizar Google Drive en Linux en tiempo real (v0.2.0) · Linux AppImage</title>
+  <meta name="description" content="GNUSync es un cliente nativo para sincronizar Google Drive en tiempo real en Linux al estilo iCloud. Gratis, sin telemetría, con escudo anti-borrado y rclone integrado en un .AppImage." />
+  <meta name="keywords" content="gnusync, google drive linux, sincronizar google drive linux tiempo real, cliente google drive ubuntu fedora, google drive sync linux appimage, rclone gui linux" />
+  <meta name="author" content="Dr. Lucas Serafín Ávalos" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://avaloslucas.github.io/gnusync/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GNUSync — Sincronizar Google Drive en Linux en tiempo real (v0.2.0) · Linux AppImage" />
+  <meta property="og:description" content="GNUSync es un cliente nativo para sincronizar Google Drive en tiempo real en Linux al estilo iCloud. Gratis, sin telemetría, con escudo anti-borrado y rclone integrado en un .AppImage." />
+  <meta property="og:url" content="https://avaloslucas.github.io/gnusync/" />
+  <meta property="og:image" content="https://avaloslucas.github.io/assets/cards/gnusync.svg" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GNUSync — Sincronizar Google Drive en Linux en tiempo real (v0.2.0) · Linux AppImage" />
+  <meta name="twitter:description" content="GNUSync es un cliente nativo para sincronizar Google Drive en tiempo real en Linux al estilo iCloud. Gratis, sin telemetría, con escudo anti-borrado y rclone integrado en un .AppImage." />
+  <meta name="twitter:image" content="https://avaloslucas.github.io/assets/cards/gnusync.svg" />
+
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "GNUSync",
+  "softwareVersion": "0.2.0",
+  "operatingSystem": "Linux x86_64 (AppImage)",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Lucas Serafín Ávalos",
+    "url": "https://avaloslucas.github.io/"
+  },
+  "url": "https://avaloslucas.github.io/gnusync/",
+  "downloadUrl": "https://github.com/avaloslucas/gnusync/releases/latest",
+  "description": "GNUSync es un cliente nativo para sincronizar Google Drive en tiempo real en Linux al estilo iCloud. Gratis, sin telemetría, con escudo anti-borrado y rclone integrado en un .AppImage.",
+  "inLanguage": [
+    "es",
+    "en"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿GNUSync funciona en Ubuntu, Fedora, Linux Mint y Arch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Al distribuirse como .AppImage autocontenido con libfuse3 y rclone incluidos, corre en prácticamente cualquier distribución Linux moderna de 64 bits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿GNUSync guarda mis contraseñas o archivos en servidores externos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. GNUSync no tiene servidores propios ni telemetría; tus tokens OAuth se guardan cifrados localmente en tu equipo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Está disponible en español e inglés?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Podés cambiar entre Español e Inglés al instante desde la interfaz o el menú del system tray."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="https://avaloslucas.github.io/">Dr. Lucas Serafín Ávalos</a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="https://avaloslucas.github.io/traductor-pdf-a-html/">Traductor PDF a HTML</a>
+        <a href="https://avaloslucas.github.io/gnusync/">GNUSync</a>
+        <a href="https://avaloslucas.github.io/ajedrez-linux/">Ajedrez Linux</a>
+        <a href="https://avaloslucas.github.io/appimage-setup/">appimage-setup</a>
+        <a href="https://avaloslucas.github.io/popupclip/">PopupClip</a>
+        <a href="https://avaloslucas.github.io/atlas-arritmias/">Atlas ECG</a>
+        <a href="https://avaloslucas.github.io/medkcal/">MedKcal</a>
+        <a href="https://github.com/avaloslucas" rel="noopener">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <div class="breadcrumb"><a href="https://avaloslucas.github.io/">← Inicio</a> / GNUSync</div>
+    <section class="hero">
+      <img class="banner" src="../assets/cards/gnusync.svg" alt="GNUSync" />
+      <h1>GNUSync — Sincronización de Google Drive en tiempo real para Linux</h1>
+      <p class="lead">Mantené tus carpetas locales sincronizadas con Google Drive en Linux igual que iCloud o Drive de escritorio. Construido en Rust + Tauri v2 con rclone embebido, interfaz bilingüe (Español / English) y privacidad 100 % local.<br/><br/><em>Real-time, iCloud-style two-way Google Drive sync for Linux (Ubuntu, Fedora, Debian, Arch) with multi-layer deletion safety, local GNOME Keyring credentials, and SHA-256 verified updates.</em></p>
+      <div class="badges">
+        <span class="badge">Versión 0.2.0</span>
+        <span class="badge">Linux x86_64 (AppImage)</span>
+        <span class="badge">Gratis · Free</span>
+        <span class="badge">🇪🇸 ES / 🇬🇧 EN</span>
+      </div>
+      <div class="cta-row">
+        
+        <a class="btn btn-green" href="https://github.com/avaloslucas/gnusync/releases/latest">📦 Descargar última versión</a>
+        <a class="btn btn-ghost" href="https://github.com/avaloslucas/gnusync">📂 Código en GitHub (ES)</a>
+        <a class="btn btn-ghost" href="https://github.com/avaloslucas/gnusync/blob/main/README.en.md">🇬🇧 English Docs</a>
+      </div>
+    </section>
+
+    <section class="section-box">
+      <h2>Características principales / Key Features</h2>
+      <ul>
+        <li><strong>Sincronización bidireccional en tiempo real:</strong> Detecta cambios locales y en Google Drive automáticamente para mantener tus carpetas siempre al día.</li>
+        <li><strong>Escudo anti-borrado en 4 capas:</strong> Evita eliminaciones masivas accidentales y ofrece resolución visual de conflictos sin perder archivos.</li>
+        <li><strong>Privacidad total (sin servidores intermedios):</strong> Usás tus propias credenciales OAuth almacenadas localmente en GNOME Keyring; tus datos viajan directo entre tu PC y Google Drive.</li>
+        <li><strong>Listo para usar en cualquier distro Linux:</strong> Empaquetado en un único .AppImage con rclone y runtime libfuse3 integrados, ícono en systray y actualización verificada por SHA-256.</li>
+      </ul>
+    </section>
+
+    <section class="section-box">
+      <h2>Cómo instalar y ejecutar en Linux</h2>
+      <pre><code>chmod +x GNUSync_0.2.0_amd64.AppImage
+./GNUSync_0.2.0_amd64.AppImage</code></pre>
+      <p>También podés integrarlo al menú del sistema y mantenerlo actualizado automáticamente usando <a href="https://avaloslucas.github.io/appimage-setup/"><code>appimage-setup</code></a>.</p>
+    </section>
+
+    <h2>Preguntas frecuentes (FAQ)</h2>
+    <details class="faq"><summary>¿GNUSync funciona en Ubuntu, Fedora, Linux Mint y Arch?</summary><p>Sí. Al distribuirse como .AppImage autocontenido con libfuse3 y rclone incluidos, corre en prácticamente cualquier distribución Linux moderna de 64 bits.</p></details>
+    <details class="faq"><summary>¿GNUSync guarda mis contraseñas o archivos en servidores externos?</summary><p>No. GNUSync no tiene servidores propios ni telemetría; tus tokens OAuth se guardan cifrados localmente en tu equipo.</p></details>
+    <details class="faq"><summary>¿Está disponible en español e inglés?</summary><p>Sí. Podés cambiar entre Español e Inglés al instante desde la interfaz o el menú del system tray.</p></details>
+
+    <footer>
+      <div>© 2026 Dr. Lucas Serafín Ávalos · Software rápido, local y sin telemetría para Linux, Medicina y Web.</div>
+      <div>
+        <a href="https://github.com/avaloslucas">GitHub</a> ·
+        <a href="https://paypal.me/lavalos84">Apoyar con PayPal</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

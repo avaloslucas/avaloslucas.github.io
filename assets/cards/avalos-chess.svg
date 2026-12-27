@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 124" width="600" height="124" role="img" aria-label="Avalos Chess">
+  <defs>
+    <linearGradient id="bg_avalos-chess" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181512"/>
+      <stop offset="100%" stop-color="#292118"/>
+    </linearGradient>
+    <clipPath id="cl_avalos-chess">
+      <rect width="600" height="124" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cl_avalos-chess)">
+    <rect width="600" height="124" fill="url(#bg_avalos-chess)"/>
+    <circle cx="515" cy="62" r="95" fill="#f59e0b" fill-opacity="0.08"/>
+    <rect x="24" y="20" width="170" height="22" rx="11" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.35"/>
+    <text x="36" y="34.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#f59e0b" letter-spacing="0.5">WEB &amp; LINUX APPIMAGE</text>
+    <text x="24" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="800" fill="#f8fafc" letter-spacing="-0.4">Avalos Chess</text>
+    <text x="24" y="101" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#cbd5e1">Multi-Engine UCI Chess · Desktop &amp; Web</text>
+    
+          <g transform="translate(476, 26)">
+            <rect width="72" height="72" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+            <rect x="4" y="4" width="16" height="16" fill="#f59e0b" fill-opacity="0.75"/>
+            <rect x="36" y="4" width="16" height="16" fill="#f59e0b" fill-opacity="0.75"/>
+            <rect x="20" y="20" width="16" height="16" fill="#f59e0b" fill-opacity="0.75"/>
+            <rect x="52" y="20" width="16" height="16" fill="#f59e0b" fill-opacity="0.75"/>
+            <rect x="4" y="36" width="16" height="16" fill="#f59e0b" fill-opacity="0.75"/>
+            <rect x="36" y="36" width="16" height="16" fill="#f59e0b" fill-opacity="0.75"/>
+            <rect x="20" y="52" width="16" height="16" fill="#f59e0b" fill-opacity="0.75"/>
+            <rect x="52" y="52" width="16" height="16" fill="#f59e0b" fill-opacity="0.75"/>
+          </g>
+        
+    <rect x="0.5" y="0.5" width="599" height="123" rx="14" fill="none" stroke="#f59e0b" stroke-opacity="0.28"/>
+  </g>
+</svg>
