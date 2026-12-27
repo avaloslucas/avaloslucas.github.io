@@ -37,6 +37,18 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://avaloslucas.github.io/electrofisiologia-cardiaca/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://avaloslucas.github.io/medkcal-guia/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://avaloslucas.github.io/atlas-arritmias/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>

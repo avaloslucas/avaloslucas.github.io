@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>appimage-setup — Instalar, actualizar y desinstalar AppImage en Linux fácilmente</title>
-  <meta name="description" content="Utilidad CLI en Bash para instalar, actualizar desde GitHub Releases con verificación SHA-256 y desinstalar archivos .AppImage en Linux, integrándolos al menú del sistema sin demonios." />
-  <meta name="keywords" content="appimage-setup, instalar appimage linux, integrar appimage menu ubuntu fedora, actualizar appimage github releases, desinstalar appimage linux, gestor appimage bash" />
+  <title>Cómo instalar AppImage en Linux (.AppImage install & update) · appimage-setup CLI</title>
+  <meta name="description" content="Instalá, integrá al menú, actualizá desde GitHub Releases (SHA-256) y desinstalá archivos .AppImage en Linux con un solo comando Bash sin demonios en segundo plano." />
+  <meta name="keywords" content="appimage install, instalar appimage linux, appimage-setup, integrar appimage menu ubuntu fedora, actualizar appimage github releases, desinstalar appimage linux" />
   <meta name="author" content="Dr. Lucas Serafín Ávalos" />
   <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="0K_9ZYUbfqDEfynSf2IdDsSJUMPAnXsv4CA1DY_iMCU" />
   <link rel="canonical" href="https://avaloslucas.github.io/appimage-setup/" />
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="appimage-setup — Instalar, actualizar y desinstalar AppImage en Linux fácilmente" />
-  <meta property="og:description" content="Utilidad CLI en Bash para instalar, actualizar desde GitHub Releases con verificación SHA-256 y desinstalar archivos .AppImage en Linux, integrándolos al menú del sistema sin demonios." />
+  <meta property="og:title" content="Cómo instalar AppImage en Linux (.AppImage install & update) · appimage-setup CLI" />
+  <meta property="og:description" content="Instalá, integrá al menú, actualizá desde GitHub Releases (SHA-256) y desinstalá archivos .AppImage en Linux con un solo comando Bash sin demonios en segundo plano." />
   <meta property="og:url" content="https://avaloslucas.github.io/appimage-setup/" />
   <meta property="og:image" content="https://avaloslucas.github.io/assets/cards/appimage-setup.svg" />
   <meta property="og:locale" content="es_AR" />
@@ -21,8 +22,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="appimage-setup — Instalar, actualizar y desinstalar AppImage en Linux fácilmente" />
-  <meta name="twitter:description" content="Utilidad CLI en Bash para instalar, actualizar desde GitHub Releases con verificación SHA-256 y desinstalar archivos .AppImage en Linux, integrándolos al menú del sistema sin demonios." />
+  <meta name="twitter:title" content="Cómo instalar AppImage en Linux (.AppImage install & update) · appimage-setup CLI" />
+  <meta name="twitter:description" content="Instalá, integrá al menú, actualizá desde GitHub Releases (SHA-256) y desinstalá archivos .AppImage en Linux con un solo comando Bash sin demonios en segundo plano." />
   <meta name="twitter:image" content="https://avaloslucas.github.io/assets/cards/appimage-setup.svg" />
 
   <link rel="stylesheet" href="../assets/style.css" />
@@ -46,7 +47,7 @@
   },
   "url": "https://avaloslucas.github.io/appimage-setup/",
   "downloadUrl": "https://github.com/avaloslucas/appimage-setup",
-  "description": "Utilidad CLI en Bash para instalar, actualizar desde GitHub Releases con verificación SHA-256 y desinstalar archivos .AppImage en Linux, integrándolos al menú del sistema sin demonios.",
+  "description": "Instalá, integrá al menú, actualizá desde GitHub Releases (SHA-256) y desinstalá archivos .AppImage en Linux con un solo comando Bash sin demonios en segundo plano.",
   "inLanguage": [
     "es",
     "en"
@@ -60,26 +61,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿En qué distribuciones de Linux funciona appimage-setup?",
+      "name": "¿Cómo instalar un archivo .AppImage en el menú de Ubuntu o Fedora?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Funciona en cualquier distribución Linux con Bash estándar (Ubuntu, Fedora, Debian, Linux Mint, Pop!_OS, Arch, openSUSE)."
+        "text": "Ejecutá «appimage-setup --install ./archivo.AppImage». Automáticamente lo guarda en ~/AppImages/, extrae su ícono y crea el acceso directo en el menú de aplicaciones."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Necesita un servicio corriendo en segundo plano como AppImageLauncher?",
+      "name": "¿Necesita un demonio en segundo plano como AppImageLauncher?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. appimage-setup corre únicamente cuando lo invocás desde la terminal o desde una app compatible, sin demonios residentes."
+        "text": "No. appimage-setup corre únicamente cuando lo ejecutás, sin servicios residentes ni hooks del sistema."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Verifica la seguridad de las descargas de GitHub?",
+      "name": "¿Verifica la integridad de las actualizaciones de GitHub?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Solo descarga desde dominios HTTPS oficiales de GitHub, valida la cabecera ELF del binario y comprueba el checksum SHA-256."
+        "text": "Sí. Descarga únicamente desde hosts HTTPS oficiales de GitHub, valida cabecera ELF y verifica el hash SHA-256."
       }
     }
   ]
@@ -91,13 +92,13 @@
     <header class="topbar">
       <a class="brand" href="https://avaloslucas.github.io/">Dr. Lucas Serafín Ávalos</a>
       <nav class="nav" aria-label="Navegación principal">
-        <a href="https://avaloslucas.github.io/traductor-pdf-a-html/">Traductor PDF a HTML</a>
-        <a href="https://avaloslucas.github.io/gnusync/">GNUSync</a>
+        <a href="https://avaloslucas.github.io/traductor-pdf-a-html/">Traducción de PDF</a>
+        <a href="https://avaloslucas.github.io/gnusync/">Google Drive Linux</a>
         <a href="https://avaloslucas.github.io/ajedrez-linux/">Ajedrez Linux</a>
-        <a href="https://avaloslucas.github.io/appimage-setup/">appimage-setup</a>
+        <a href="https://avaloslucas.github.io/appimage-setup/">AppImage Install</a>
         <a href="https://avaloslucas.github.io/popupclip/">PopupClip</a>
-        <a href="https://avaloslucas.github.io/atlas-arritmias/">Atlas ECG</a>
-        <a href="https://avaloslucas.github.io/medkcal/">MedKcal</a>
+        <a href="https://avaloslucas.github.io/electrofisiologia-cardiaca/">Electrofisiología</a>
+        <a href="https://avaloslucas.github.io/medkcal-guia/">MedKcal</a>
         <a href="https://github.com/avaloslucas" rel="noopener">GitHub ↗</a>
       </nav>
     </header>
@@ -105,8 +106,8 @@
     <div class="breadcrumb"><a href="https://avaloslucas.github.io/">← Inicio</a> / appimage-setup</div>
     <section class="hero">
       <img class="banner" src="../assets/cards/appimage-setup.svg" alt="appimage-setup" />
-      <h1>appimage-setup — Instalá, actualizá y desinstalá archivos .AppImage en Linux</h1>
-      <p class="lead">Integrá cualquier archivo .AppImage al menú de aplicaciones de Linux con un solo comando: organiza tus apps en ~/AppImages/, extrae el ícono oficial, actualiza directo desde GitHub Releases con verificación SHA-256 y desinstala sin dejar archivos residuales.<br/><br/><em>Lightweight zero-daemon Bash CLI to install, update directly from GitHub Releases (with fail-closed SHA-256 verification), list, and cleanly uninstall Linux .AppImage applications.</em></p>
+      <h1>Cómo instalar archivos .AppImage en Linux — appimage-setup (CLI)</h1>
+      <p class="lead">Resolvé el clásico <b><code>.AppImage install</code> en Linux</b> con un comando limpio: <b>appimage-setup</b> organiza tus aplicaciones en <code>~/AppImages/</code>, extrae el ícono oficial, crea el acceso directo en el menú de GNOME/KDE/XFCE, actualiza desde GitHub Releases verificando <b>SHA-256</b> y desinstala sin dejar basura.<br/><br/><em>Simple Linux .AppImage install, GitHub Releases SHA-256 updater, and clean uninstaller in a single lightweight Bash CLI — adds clean desktop menu icons with zero background daemons.</em></p>
       <div class="badges">
         <span class="badge">Versión 1.0.0</span>
         <span class="badge">Linux (Bash CLI)</span>
@@ -122,29 +123,32 @@
     </section>
 
     <section class="section-box">
-      <h2>Características principales / Key Features</h2>
+      <h2>Ventajas para instalar y gestionar .AppImage en Linux / Key Features</h2>
       <ul>
-        <li><strong>Integración limpia al menú de Linux:</strong> Extrae el ícono oficial, crea el archivo .desktop con nombre limpio y evita accesos rotos en GNOME, KDE o XFCE.</li>
-        <li><strong>Actualización directa desde GitHub Releases:</strong> Usá --install-github usuario/repo o --update usuario/repo: detecta tu arquitectura, verifica SHA-256 y borra automáticamente la versión anterior.</li>
+        <li><strong>Integración automática al menú del sistema:</strong> Extrae el ícono oficial y genera el archivo .desktop limpio en ~/.local/share/applications/ sin accesos duplicados ni rotos.</li>
+        <li><strong>Instalar y actualizar desde GitHub Releases:</strong> Usá --install-github usuario/repo o --update usuario/repo: detecta tu arquitectura, verifica SHA-256 y borra la versión anterior automáticamente.</li>
         <li><strong>Desinstalación limpia por nombre o número:</strong> Ejecutá --list y luego --uninstall 2 (o por nombre) para eliminar el .AppImage, ícono, lanzador y opcionalmente caché/configuración.</li>
-        <li><strong>Cero demonios en segundo plano:</strong> Un único script en Bash nativo rápido y auditable, sin procesos residentes consumiendo memoria.</li>
+        <li><strong>Sin demonios en segundo plano:</strong> Un único script Bash nativo rápido y auditable, sin procesos residentes consumiendo memoria.</li>
       </ul>
     </section>
 
     <section class="section-box">
-      <h2>Cómo instalar y ejecutar en Linux</h2>
+      <h2>Instalación rápida en 2 líneas (.AppImage install en Linux)</h2>
       <pre><code>curl -fL https://raw.githubusercontent.com/avaloslucas/appimage-setup/main/appimage-setup -o ~/.local/bin/appimage-setup
 chmod +x ~/.local/bin/appimage-setup
 
-# Ejemplo: instalar o actualizar una app desde GitHub
+# Instalar un .AppImage local al menú de Linux
+appimage-setup --install ./MiApp.AppImage
+
+# Instalar o actualizar directo desde GitHub Releases (SHA-256)
 appimage-setup --install-github avaloslucas/gnusync --name "GNUSync"</code></pre>
-      <p>También podés integrarlo al menú del sistema y mantenerlo actualizado automáticamente usando <a href="https://avaloslucas.github.io/appimage-setup/"><code>appimage-setup</code></a>.</p>
+      <p>También podés integrarlo al menú de Linux y mantenerlo actualizado automáticamente usando <a href="https://avaloslucas.github.io/appimage-setup/"><code>appimage-setup</code></a>.</p>
     </section>
 
     <h2>Preguntas frecuentes (FAQ)</h2>
-    <details class="faq"><summary>¿En qué distribuciones de Linux funciona appimage-setup?</summary><p>Funciona en cualquier distribución Linux con Bash estándar (Ubuntu, Fedora, Debian, Linux Mint, Pop!_OS, Arch, openSUSE).</p></details>
-    <details class="faq"><summary>¿Necesita un servicio corriendo en segundo plano como AppImageLauncher?</summary><p>No. appimage-setup corre únicamente cuando lo invocás desde la terminal o desde una app compatible, sin demonios residentes.</p></details>
-    <details class="faq"><summary>¿Verifica la seguridad de las descargas de GitHub?</summary><p>Sí. Solo descarga desde dominios HTTPS oficiales de GitHub, valida la cabecera ELF del binario y comprueba el checksum SHA-256.</p></details>
+    <details class="faq"><summary>¿Cómo instalar un archivo .AppImage en el menú de Ubuntu o Fedora?</summary><p>Ejecutá «appimage-setup --install ./archivo.AppImage». Automáticamente lo guarda en ~/AppImages/, extrae su ícono y crea el acceso directo en el menú de aplicaciones.</p></details>
+    <details class="faq"><summary>¿Necesita un demonio en segundo plano como AppImageLauncher?</summary><p>No. appimage-setup corre únicamente cuando lo ejecutás, sin servicios residentes ni hooks del sistema.</p></details>
+    <details class="faq"><summary>¿Verifica la integridad de las actualizaciones de GitHub?</summary><p>Sí. Descarga únicamente desde hosts HTTPS oficiales de GitHub, valida cabecera ELF y verifica el hash SHA-256.</p></details>
 
     <footer>
       <div>© 2026 Dr. Lucas Serafín Ávalos · Software rápido, local y sin telemetría para Linux, Medicina y Web.</div>
